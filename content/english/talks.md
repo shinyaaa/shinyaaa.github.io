@@ -7,7 +7,7 @@ author = "Shinya Kato"
 +++
 
 ## English
-- PGConf.Asia 2026 (Nov. 2026): Vacuum Observability: Lessons from Real-World Troubleshooting [[PDF](https://pgconf.asia/cfp-slide.php?id=bd071dbcc8fe8fb9ce946593d288a393&fn=20261117_PGConf.Asia_2026.pdf)] [[Schedule](https://pgconf.asia/EN/2026/proposals/?id=c73d384d-2677-49f9-84ce-720c826e72ee)]
+- PGConf.Asia 2026 (Nov. 2026): Vacuum Observability: Lessons from Real-World Troubleshooting [[PDF](https://pgconf.asia/cfp-slide.php?id=bd071dbcc8fe8fb9ce946593d288a393&fn=20261117_PGConf.Asia_2026.pdf)] [[Schedule](https://pgconf.asia/EN/2026/proposals/?id=c73d384d-2677-49f9-84ce-720c826e72ee)] [[Video](https://www.youtube.com/watch?v=R6XeWq-079Y)]
 - POSETTE 2025 (Jun. 2025): Can We Use Rust to Develop Extensions for PostgreSQL? [[SlideShare](https://www.slideshare.net/slideshow/postgresql-extensions-development-in-rust-posette-2025-nttdata/280429555)] [[Schedule](https://posetteconf.com/2025/talks/can-we-use-rust-to-develop-extensions-for-postgresql/)] [[Video](https://youtu.be/0NKFVQq0YuA)]
 - Postgres Ibiza 2023 (Aug. 2023): PostgreSQL on Kubernetes: Realizing High Availability with PGO [[SlideShare](https://www.slideshare.net/slideshow/postgres-k8s-ha-pgo-postgres-ibiza-2023-nttdata/260245161)] [[Schedule](https://pgibz.io/2023/schedule.html)]
 
